@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل تشغيل إنفيكسا — من أول تشغيل لحد أول فاتورة</title>
+<meta name="description" content="دليل تشغيل إنفيكسا لصاحب السوبر ماركت: التنصيب، التسجيل، الكاشير، المخزون، الفواتير، المشتريات، الموظفين، التقارير، والنسخ الاحتياطي.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="3M">
+<meta property="og:title" content="دليل تشغيل إنفيكسا">
+<meta property="og:description" content="دليل تشغيل إنفيكسا لصاحب السوبر ماركت: التنصيب، التسجيل، الكاشير، المخزون، الفواتير، المشتريات، الموظفين، التقارير، والنسخ الاحتياطي.">
+<meta property="og:image" content="https://lo69t.github.io/invexa-guide/assets/img/dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1230">
+<link rel="icon" href="assets/img/icon-128.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{--navy:#0B1230;--navy-2:#060A1C;--gold:#E3A72F;--gold-2:#C88C15;--ink:#0F1729;--muted:#5B6478;--bg:#FBFBFD;--line:rgba(11,18,48,.12);--soft:#F2F4F9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Tajawal','Cairo',system-ui,sans-serif;font-size:17.5px;line-height:1.9;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-family:'Cairo','Tajawal',sans-serif;font-weight:800;line-height:1.35;letter-spacing:-.2px}
+p{margin:0}
+a{color:#1B3A8C;text-decoration:none}
+img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:50;background:rgba(6,10,28,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{width:min(1120px,94vw);margin-inline:auto;display:flex;align-items:center;gap:14px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.cube{width:36px;height:36px;border-radius:10px;background:linear-gradient(160deg,#1B2B60,#0B1230);border:1px solid rgba(227,167,47,.4);display:grid;place-items:center;flex:none}
+.cube svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linejoin:round}
+.brand b{font-family:'Cairo',sans-serif;font-size:16px;font-weight:900;letter-spacing:1.2px}
+.brand span{display:block;font-size:10px;color:rgba(255,255,255,.55);letter-spacing:1.8px}
+.nav .back{margin-inline-start:auto;font-size:14px;color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.22);padding:7px 14px;border-radius:9px}
+.nav .back:hover{background:rgba(255,255,255,.1)}
+
+.doc{width:min(1120px,94vw);margin-inline:auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:48px;padding:44px 0 80px;align-items:start}
+.toc{position:sticky;top:76px;font-size:14.5px}
+.toc b{display:block;font-family:'Cairo',sans-serif;font-size:13px;letter-spacing:1px;color:var(--muted);margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.toc a{display:block;padding:7px 11px;border-radius:8px;color:#28324A}
+.toc a:hover{background:rgba(227,167,47,.14);color:var(--gold-2)}
+main{min-width:0}
+.title{background:linear-gradient(160deg,#1B2B60,#0B1230 60%,#060A1C);color:#fff;border-radius:20px;padding:44px 40px;margin-bottom:14px;position:relative;overflow:hidden}
+.title:after{content:"";position:absolute;inset:auto -10% -40% -10%;height:80%;background:radial-gradient(50% 60% at 50% 0,rgba(227,167,47,.18),transparent 70%)}
+.title>*{position:relative;z-index:1}
+.title .k{font-size:12.5px;letter-spacing:2px;color:var(--gold);font-weight:700}
+.title h1{font-size:clamp(26px,4vw,40px);margin-top:10px}
+.title p{margin-top:12px;color:rgba(255,255,255,.8);font-size:16.5px;max-width:560px}
+.title .meta{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.65)}
+
+section.sec{padding:34px 0 6px;border-top:1px solid var(--line);margin-top:26px}
+section.sec:first-of-type{border-top:0;margin-top:6px}
+.sec h2{font-size:clamp(21px,2.6vw,27px);display:flex;align-items:center;gap:12px;scroll-margin-top:80px}
+.sec h2 .num{width:34px;height:34px;flex:none;border-radius:10px;background:rgba(227,167,47,.16);color:var(--gold-2);display:grid;place-items:center;font-size:15px;font-weight:900}
+.sec .lead{margin-top:10px;color:var(--muted);font-size:16.5px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;font-size:16.5px}
+.steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:2px;width:28px;height:28px;border-radius:9px;background:#fff;border:1px solid rgba(200,140,21,.35);color:var(--gold-2);display:grid;place-items:center;font-family:'Cairo',sans-serif;font-size:13.5px;font-weight:800}
+.steps li b{font-weight:700}
+ul.plain{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:11px}
+ul.plain li{position:relative;padding-inline-start:22px;font-size:16.5px}
+ul.plain li:before{content:"";position:absolute;inset-inline-start:2px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.callout{margin-top:20px;border-radius:14px;padding:16px 20px;font-size:15.8px;line-height:1.8;border:1px solid}
+.callout.tip{background:var(--soft);border-color:rgba(11,18,48,.14);color:#1A2440}
+.callout.warn{background:#FFF8E9;border-color:rgba(200,140,21,.3);color:#6B4A08}
+.callout b{font-family:'Cairo',sans-serif}
+figure.shot{margin:22px 0 0;background:#0B1230;border-radius:14px;padding:12px;border:1px solid rgba(11,18,48,.2)}
+figure.shot img{border-radius:8px}
+figure.shot figcaption{margin-top:10px;font-size:13.5px;color:rgba(255,255,255,.65);text-align:center}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15.5px}
+th,td{text-align:start;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-family:'Cairo',sans-serif;font-size:14.5px;font-weight:700}
+tr:last-child td{border-bottom:0}
+.tblwrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+code{background:var(--soft);padding:2px 7px;border-radius:6px;font-family:ui-monospace,monospace;font-size:.88em;direction:ltr;display:inline-block}
+.end{margin-top:34px;background:var(--soft);border:1px solid rgba(11,18,48,.12);border-radius:16px;padding:26px 24px}
+.end h3{font-size:19px}
+.end p{margin-top:8px;color:#28324A;font-size:15.8px}
+.end .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14.5px;font-family:'Cairo',sans-serif;background:linear-gradient(180deg,var(--gold),var(--gold-2));color:#20180A}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);background:#fff;padding:28px 0;font-size:14px;color:var(--muted)}
+footer .wrap{width:min(1120px,94vw);margin-inline:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#1B3A8C}
+@media (max-width:900px){
+  .doc{grid-template-columns:1fr;gap:20px;padding:26px 0 60px}
+  .toc{position:static;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 8px}
+  .toc b{display:none}
+  .toc ol{grid-template-columns:1fr 1fr;gap:0 8px}
+  .toc a{padding:9px 10px;font-size:14px}
+  .title{padding:30px 22px;border-radius:16px}
+}
+@media (max-width:560px){
+  .toc ol{grid-template-columns:1fr}
+  body{font-size:17px}
+}
+@media print{
+  header,footer,.toc,.end .links{display:none}
+  .doc{grid-template-columns:1fr}
+  .title{background:#0B1230 !important;-webkit-print-color-adjust:exact}
+  section.sec{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="https://lo69t.github.io/invexa/">
+      <span class="cube"><svg viewBox="0 0 24 24"><path d="M12 3 21 8v8l-9 5-9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+      <div><b>INVEXA</b><span>دليل التشغيل</span></div>
+    </a>
+    <a class="back" href="https://lo69t.github.io/invexa/">موقع إنفيكسا</a>
+  </div>
+</header>
+
+<div class="doc">
+  <aside class="toc">
+    <b>محتويات الدليل</b>
+    <ol>
+      <li><a href="#s1">قبل ما تبدأ</a></li>
+      <li><a href="#s2">أول تشغيل</a></li>
+      <li><a href="#s3">سجّل محلك</a></li>
+      <li><a href="#s4">الغلاف والرئيسية</a></li>
+      <li><a href="#s5">شاشة الكاشير</a></li>
+      <li><a href="#s6">الدفع والباقي</a></li>
+      <li><a href="#s7">المنتجات والمخزون</a></li>
+      <li><a href="#s8">الفواتير والمرتجعات</a></li>
+      <li><a href="#s9">المشتريات والمصروفات</a></li>
+      <li><a href="#s10">التقارير</a></li>
+      <li><a href="#s11">الموظفين والصلاحيات</a></li>
+      <li><a href="#s12">الإعدادات والنسخة الاحتياطية</a></li>
+      <li><a href="#s13">الاسم اللي بيشوفه عميلك</a></li>
+      <li><a href="#s14">حل المشاكل الشائعة</a></li>
+    </ol>
+  </aside>
+
+  <main>
+    <div class="title">
+      <div class="k">INVEXA · SMART INVENTORY · الإصدار 1.1</div>
+      <h1>دليل التشغيل</h1>
+      <p>نظام إدارة المخزون والبيع — من أول تشغيل لحد أول فاتورة. الدليل ده مكتوب لصاحب المحل، مش للمبرمجين.</p>
+      <div class="meta">
+        <span>إدارة: محمد محبوب نصار</span>
+        <span dir="ltr">01012289349</span>
+        <span>by 3M — ديسمبر 2026</span>
+      </div>
+    </div>
+
+    <section class="sec" id="s1">
+      <h2><span class="num">1</span> قبل ما تبدأ</h2>
+      <p class="lead">كل حاجة محتاجها جوه فولدر واحد. مش محتاج تسطّب أي حاجة زيادة، ولا تحتاج إنترنت بعد أول مرة.</p>
+      <div class="tblwrap">
+        <table>
+          <tr><th>المكان</th><th>إيه ده</th></tr>
+          <tr><td>اقرأني.txt</td><td>صفحة صغيرة بتقول إيه اللي في كل فولدر، وإزاي تشغّل البرنامج في خطوة واحدة.</td></tr>
+          <tr><td>البرنامج</td><td>البرنامج نفسه. جواه <code>start.bat</code> (زرار التشغيل) و«ابدأ-هنا.bat» (نفس الزرار بالعربي) وفولدر <code>app</code>.</td></tr>
+          <tr><td>البرنامج\app\data</td><td>قاعدة البيانات بتاعتك — المنتجات والفواتير. دي اللي بتتعمل عليها النسخة الاحتياطية.</td></tr>
+          <tr><td>أيقونة على سطح المكتب.bat</td><td>لو أيقونة البرنامج على سطح المكتب اتمسحت، دبل كليك عليه وبترجع تاني.</td></tr>
+          <tr><td>الموقع</td><td>صفحة تعريفية بالبرنامج تفتحها في أي متصفح لو حبيت تعرضه لحد — دبل كليك على <code>index.html</code>.</td></tr>
+          <tr><td>الفيديو</td><td>فيديو شرح البرنامج.</td></tr>
+          <tr><td>الدليل</td><td>دليل التشغيل — PDF.</td></tr>
+        </table>
+      </div>
+      <h3 style="margin-top:28px;font-size:19px">المتطلبات</h3>
+      <ul class="plain">
+        <li>ويندوز 10 أو 11 (64 بت).</li>
+        <li>إنترنت أول مرة بس — لتحميل مشغّل البرنامج أوتوماتيك (حجمه حوالي 30 ميجا). بعد كده البرنامج بيشتغل أوفلاين تمامًا.</li>
+        <li>طابعة إيصالات 80 مم أو طابعة عادية (اختياري).</li>
+      </ul>
+      <div class="callout warn"><b>مهم:</b> البرنامج بيشتغل على جهازك انت بس. مفيش بيانات بتطلع على الإنترنت، ومفيش اشتراك شهري، ومفيش حساب تفتحه في أي مكان.</div>
+      <div class="callout tip">البرنامج مصمم لجهاز واحد في المحل. لو عايز تشغله على جهاز تاني، انقل الفولدر كله بالنسخة الاحتياطية (صفحة الإعدادات).</div>
+    </section>
+
+    <section class="sec" id="s2">
+      <h2><span class="num">2</span> أول تشغيل</h2>
+      <p class="lead">دي أول مرة بس. بعد كده هتفتحه بنفس الطريقة في ثانية.</p>
+      <ol class="steps">
+        <li><b>فك ضغط الفولدر:</b> كليك يمين على ملف الـ zip ← Extract All ← اختار مكان ثابت زي <code>C:\3M</code>، مش تشتغلوش من جوه ملف الـ zip نفسه.</li>
+        <li><b>دبل كليك</b> على <code>start.bat</code> (أو ابدأ-هنا.bat — نفس الحاجة). هتفتح شاشة سودة فيها كلام. سيبها مفتوحة — دي اللي البرنامج شغال جواها.</li>
+        <li><b>المتصفح هيفتح لوحده</b> على العنوان <code>http://localhost:7777</code>. لو مفتحش، افتح المتصفح واكتب العنوان ده بنفسك.</li>
+      </ol>
+      <div class="callout tip"><b>أيقونة على سطح المكتب:</b> أول تشغيل ناجح البرنامج بيعمل لوحده أيقونة اسمها Invexa على سطح المكتب. بعد كده افتح البرنامج من الأيقونة دي على طول — بتفتح في شباك عادي. ولو الأيقونة اتمسحت، دبل كليك على «أيقونة على سطح المكتب.bat» وبترجع.</div>
+      <div class="callout warn">لو ويندوز طلّع تحذير أزرق أو رسالة SmartScreen: اضغط More info وبعدها Run anyway. الرسالة دي بتيجي لأي ملف bat نزلته من النت، مش معناه إن فيه مشكلة.</div>
+      <h3 style="margin-top:26px;font-size:19px">أول مرة بس: تحميل المشغّل</h3>
+      <p style="margin-top:10px;color:var(--muted)">لو الجهاز مفيهوش مشغّل JavaScript، الشباك الأسود هيعرض رسالة إنه بيحمّل المشغّل أوتوماتيك. استنى دقيقة أو دقيقتين لحد ما يكتب «البرنامج شغال»، وبعدها المتصفح هيفتح لوحده.</p>
+      <div class="callout tip">لو التحميل فشل (نت ضعيف أو الجهاز مانع التحميل)، حمّل الملف بنفسك من الموقع الرسمي للمشغّل، ووسطّبه، وبعدها دبل كليك على start.bat تاني.</div>
+      <h3 style="margin-top:26px;font-size:19px">تقفل البرنامج إزاي</h3>
+      <p style="margin-top:10px;color:var(--muted)">اقفل الشباك الأسود. البرنامج بيقفل وبيحفظ كل حاجة. متقفلوش من تاب المتصفح بس — ده بيقفل الشاشة ومش بيقفل البرنامج.</p>
+    </section>
+
+    <section class="sec" id="s3">
+      <h2><span class="num">3</span> سجّل محلك</h2>
+      <p class="lead">أول ما البرنامج يفتح، هتلاقي شاشة تسجيل. اكتب بيانات المحل وحساب المدير — دي بتتعمل مرة واحدة بس.</p>
+      <div class="tblwrap">
+        <table>
+          <tr><th>الخانة</th><th>تكتب فيها إيه</th></tr>
+          <tr><td>اسم المحل</td><td>الاسم اللي هيظهر على الفاتورة المطبوعة وفي كل شاشة.</td></tr>
+          <tr><td>اسم المدير</td><td>اسمك. بيظهر في الغلاف وجنب كل حركة في البرنامج.</td></tr>
+          <tr><td>اسم المستخدم</td><td>اللي هتدخل بيه — بالإنجليزي، مثلًا: admin أو mohamed.</td></tr>
+          <tr><td>كلمة المرور</td><td>4 حروف على الأقل. خليها حاجة تفتكرها، ومتكتبهاش على ورقة جنب الجهاز.</td></tr>
+        </table>
+      </div>
+      <div class="callout tip">بعد كده: الشاشة اللي بتفتح دايماً بتطلب اسم مستخدم + كلمة مرور. لو نسيت كلمة المرور، يقدر يغيرها لك أي موظف من صفحة الموظفين.</div>
+      <figure class="shot"><img src="assets/img/dashboard.png" alt="الشاشة الرئيسية في إنفيكسا"><figcaption>الشاشة الرئيسية بعد الدخول</figcaption></figure>
+    </section>
+
+    <section class="sec" id="s4">
+      <h2><span class="num">4</span> الغلاف والرئيسية</h2>
+      <p class="lead">الغلاف هو أول حاجة بتشوفها: اسم الشركة، اسم المدير، والخدمات. الزرار العربي بينقلك على التسجيل أو الدخول.</p>
+      <h3 style="margin-top:24px;font-size:19px">الرئيسية بعد الدخول</h3>
+      <p style="margin-top:10px;color:var(--muted)">أربع أرقام في أول الشاشة: مبيعات النهاردة، ربح النهاردة، عدد النواقص، ومبيعات آخر أسبوع. وتحتهم حركة البيع يوم بيوم، والأصناف اللي بتخلص، وآخر الفواتير.</p>
+      <ul class="plain">
+        <li><b>الأصناف اللي بتخلص:</b> كل صنف نزل تحت حد التنبيه.</li>
+        <li><b>حركة البيع آخر 7 أيام:</b> تشوف الفرق بين الأيام بسرعة.</li>
+        <li><b>آخر الفواتير:</b> تفتح أي فاتورة من هنا على طول.</li>
+        <li><b>الأكثر مبيعًا النهاردة:</b> تعرف إيه اللي بيتحرك فعلًا.</li>
+      </ul>
+      <div class="callout tip">القائمة الجانبية فيها: الرئيسية، الكاشير، المنتجات والمخزون، الفواتير، العملاء، الموردين، المشتريات، المصروفات، التقارير، الموظفين، والإعدادات.</div>
+    </section>
+
+    <section class="sec" id="s5">
+      <h2><span class="num">5</span> شاشة الكاشير</h2>
+      <p class="lead">دي الشاشة اللي هتقعد عليها طول اليوم. كل حاجة فيها بتتعمل بالماس أو بالباركود.</p>
+      <ol class="steps">
+        <li>امسح الباركود في الخانة اللي فوق، أو اكتب أول حروف من اسم المنتج. لو المنتج واحد، اضغط Enter وهيتضاف لوحده.</li>
+        <li>أو اضغط على كارت المنتج نفسه. كل ضغطة بتزوّد الكمية واحد. عدّل الكمية من + و − أو اكتب الرقم على طول.</li>
+        <li>لو فيه خصم، اكتبه في خانة الخصم. الإجمالي بيتحسب لوحده.</li>
+        <li>اضغط إتمام البيع ← اختار طريقة الدفع ← اكتب المدفوع ← البرنامج بيحسب الباقي ← تم البيع.</li>
+        <li>في شاشة النجاح، اضغط طباعة الفاتورة. الفاتورة بتتطبع على مقاس 80 مم.</li>
+      </ol>
+      <div class="callout tip"><b>اختصارات:</b> F2 ينقلك لخانة البحث · Enter يضيف أول نتيجة · Esc يفرغ الفاتورة.</div>
+      <figure class="shot"><img src="assets/img/pos.png" alt="شاشة الكاشير في إنفيكسا"><figcaption>شاشة الكاشير — المنتجات يمين، والفاتورة شمال</figcaption></figure>
+    </section>
+
+    <section class="sec" id="s6">
+      <h2><span class="num">6</span> الدفع والباقي</h2>
+      <p class="lead">شاشة الدفع بتطلع بعد ما تضغط «إتمام البيع». فيها المطلوب، وطريقة الدفع، والباقي للعميل.</p>
+      <ul class="plain">
+        <li><b>طرق الدفع:</b> كاش (اكتب اللي العميل مدّه إيده، والبرنامج يحسب الباقي أو تضغط المبلغ بالظبط) · كارت / محفظة (البرنامج بيسجل الفاتورة بالطريقة دي من غير حساب باقي).</li>
+        <li><b>العميل الاختياري:</b> لو الفاتورة آجل، بتتسجل على العميل في حركة باسم الفاتورة.</li>
+        <li><b>المخزون بيتحدّث لوحده:</b> كل صنف اتباع، رصيده بيقل في نفس اللحظة، وبيتسجل في حركة المخزون.</li>
+      </ul>
+      <h3 style="margin-top:26px;font-size:19px">لو العميل رجّع حاجة</h3>
+      <ol class="steps">
+        <li>افتح الفاتورة من صفحة الفواتير ← إرجاع أصناف.</li>
+        <li>حدد الكمية ← اكتب السبب.</li>
+        <li>الرصيد بيرجع للمخزون، والفاتورة بتتعدل، والربح بيتعدل.</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="s7">
+      <h2><span class="num">7</span> المنتجات والمخزون</h2>
+      <p class="lead">كل صنف في المحل بسعره وتكلفته وهامش ربحه ورصيده. النواقص بتظهر بلون مختلف.</p>
+      <ol class="steps">
+        <li>اضغط «منتج جديد» واكتب: الاسم، الباركود (امسحه بالجهاز لو عندك)، القسم، سعر البيع، سعر التكلفة، الرصيد، حد التنبيه.</li>
+        <li>القسم بيتعمل من نفس الشاشة لو مش موجود.</li>
+        <li>الرصيد بيتحدّث تلقائيًا مع البيع والشراء، وتقدر تعدّله يدوي من تعديل المنتج.</li>
+      </ol>
+      <div class="callout tip">حد التنبيه هو الرقم اللي لما الصنف ينزل تحته، بيظهر في «الأصناف اللي بتخلص» في الرئيسية.</div>
+      <figure class="shot"><img src="assets/img/products.png" alt="شاشة المنتجات والمخزون"><figcaption>المنتجات والمخزون</figcaption></figure>
+    </section>
+
+    <section class="sec" id="s8">
+      <h2><span class="num">8</span> الفواتير والمرتجعات</h2>
+      <p class="lead">كل فاتورة محفوظة بتفاصيلها. تقدر تفتح أي واحدة وتطبعها تاني أو ترجع منها.</p>
+      <ul class="plain">
+        <li>فلتر بالتاريخ (النهاردة / أمس / 7 أيام / الشهر) أو اكتب رقم الفاتورة.</li>
+        <li>تفاصيل الفاتورة فيها: الأصناف، السعر، الإجمالي، والمرتجع.</li>
+        <li>زرار طباعة بيعيد طباعة الإيصال، وزرار إرجاع أصناف بيرجّع الكمية للمخزون.</li>
+      </ul>
+      <div class="callout tip">الحالة بتظهر جنب كل فاتورة: مكتملة أو فيها مرتجع.</div>
+    </section>
+
+    <section class="sec" id="s9">
+      <h2><span class="num">9</span> المشتريات والموردين والمصروفات</h2>
+      <p class="lead">عشان الربح يطلع صح، لازم البرنامج يعرف البضاعة جت بكام، والمحل بيصرف كام.</p>
+      <h3 style="margin-top:22px;font-size:19px">فاتورة شراء</h3>
+      <ol class="steps">
+        <li>من صفحة المشتريات ← فاتورة شراء ← اختار المورد.</li>
+        <li>ضيف الأصناف والكميات وأسعار التكلفة، واحفظ.</li>
+        <li>المخزون بيزيد، وسعر التكلفة بيتحدّث للصنف.</li>
+      </ol>
+      <h3 style="margin-top:24px;font-size:19px">الموردين</h3>
+      <p style="margin-top:10px;color:var(--muted)">اسم المورد وتليفونه وملاحظة عنه، وكل مورد بفواتير الشراء بتاعته.</p>
+      <h3 style="margin-top:24px;font-size:19px">المصروفات</h3>
+      <p style="margin-top:10px;color:var(--muted)">إيجار، كهرباء، مرتبات، نقل، صيانة — المصروفات بتتخصم من الربح في التقارير، عشان الرقم اللي تشوفه يكون صافي فعلًا.</p>
+    </section>
+
+    <section class="sec" id="s10">
+      <h2><span class="num">10</span> التقارير</h2>
+      <p class="lead">أهم صفحة في البرنامج لو انت صاحب المحل. بتقولك كسبت كام، وإيه اللي بيبيع، وإيه اللي واقف.</p>
+      <div class="tblwrap">
+        <table>
+          <tr><th>الرقم</th><th>معناه</th></tr>
+          <tr><td>المبيعات</td><td>إجمالي الفواتير في الفترة.</td></tr>
+          <tr><td>المرتجعات</td><td>اللي رجع من العملاء واتخصم.</td></tr>
+          <tr><td>تكلفة البضاعة</td><td>اللي دفعته فعلًا في البضاعة اللي اتباعت.</td></tr>
+          <tr><td>إجمالي الربح</td><td>المبيعات − المرتجعات − التكلفة.</td></tr>
+          <tr><td>صافي الربح</td><td>إجمالي الربح − المصروفات. ده الرقم اللي بيدخل جيبك.</td></tr>
+        </table>
+      </div>
+      <div class="callout tip"><b>جرّب الفترات:</b> النهاردة، أمس، 7 أيام، الشهر، أو أي تاريخين. وتحت في الصفحة: الأصناف الأكثر مبيعًا بالربح، وتوزيع طرق الدفع.</div>
+      <figure class="shot"><img src="assets/img/reports.png" alt="شاشة التقارير"><figcaption>التقارير — المبيعات والربح والمصروفات</figcaption></figure>
+    </section>
+
+    <section class="sec" id="s11">
+      <h2><span class="num">11</span> الموظفين والصلاحيات</h2>
+      <p class="lead">تقدر تضيف كاشير لكل شيفت، وكل واحد بحسابه. تعرف مين عمل أنهي فاتورة.</p>
+      <div class="tblwrap">
+        <table>
+          <tr><th>الصلاحية</th><th>بتشوف إيه</th></tr>
+          <tr><td>المدير</td><td>كل حاجة: المنتجات، أسعار التكلفة، التقارير، الموظفين، الإعدادات، النسخ الاحتياطي.</td></tr>
+          <tr><td>الكاشير</td><td>شاشة البيع والفواتير، يشوف بس — مش شايف التكلفة ولا الأرباح ولا الإعدادات.</td></tr>
+        </table>
+      </div>
+      <ol class="steps">
+        <li>الموظفين ← موظف جديد ← الاسم، اسم المستخدم، كلمة المرور، الصلاحية.</li>
+        <li>لو موظف ساب الشغل، حوّل حالته لـ «موقوف» بدل ما تحذفه — كده فواتيره القديمة تفضل موجودة.</li>
+      </ol>
+      <div class="callout warn"><b>مهم:</b> كل واحد ليه اسم مستخدم خاص. متدخلش حد كلمة مرور حد تاني — عشان تعرف مين عمل إيه.</div>
+    </section>
+
+    <section class="sec" id="s12">
+      <h2><span class="num">12</span> الإعدادات والنسخة الاحتياطية</h2>
+      <p class="lead">من هنا بتظبط اسم المحل وتليفونه اللي بيطلعوا على الفاتورة، وتظبط الطباعة، وتاخد نسخة من بياناتك.</p>
+      <h3 style="margin-top:22px;font-size:19px">الطباعة</h3>
+      <ol class="steps">
+        <li><b>طباعة تلقائية بعد البيع</b> شغالة من الأول: أول ما تخلّص البيع، الإيصال بيطلع لوحده على طابعة 80 مم. تقفلها أو تشغّلها من الإعدادات ← الطباعة والباركود.</li>
+        <li>ولو قفلتها، زرار <b>طباعة الفاتورة</b> بيظهر في شاشة البيع بعد الدفع.</li>
+      </ol>
+      <h3 style="margin-top:24px;font-size:19px">خد نسخة احتياطية كل يوم</h3>
+      <ol class="steps">
+        <li>الإعدادات ← <b>تنزيل نسخة احتياطية</b>. هينزل ملف اسمه <code>dokkan-backup-...</code>.</li>
+        <li>حط الملف على فلاشة أو جوجل درايف، مش على نفس الجهاز بس.</li>
+        <li>لو الجهاز باظ: سطّب البرنامج من جديد ← الإعدادات ← <b>استرجاع</b> ← اختار الملف. كل حاجة ترجع زي ما كانت.</li>
+      </ol>
+      <div class="callout tip">قبل أي استرجاع، البرنامج بياخد نسخة أوتوماتيك من البيانات الحالية في فولدر <code>app\data\backups</code>، فمفيش خطر إنك تضيّع حاجة.</div>
+      <figure class="shot"><img src="assets/img/settings.png" alt="شاشة الإعدادات"><figcaption>الإعدادات — بيانات المحل، الطباعة، والنسخة الاحتياطية</figcaption></figure>
+    </section>
+
+    <section class="sec" id="s13">
+      <h2><span class="num">13</span> الاسم اللي بيشوفه عميلك</h2>
+      <p class="lead">الغلاف بيحمل هوية صاحب البرنامج: علامة 3M واسم المطور وتليفونه — ثابتة. اللي بتغيّره انت هو بيانات محلك.</p>
+      <div class="tblwrap">
+        <table>
+          <tr><th>اللي على الغلاف (ثابت)</th><th></th></tr>
+          <tr><td>علامة 3M</td><td>في آخر سطر الغلاف</td></tr>
+          <tr><td>اسم المطور</td><td>محمد محبوب نصار</td></tr>
+          <tr><td>تليفون المطور</td><td dir="ltr">01012289349</td></tr>
+          <tr><td>اسم البرنامج</td><td>INVEXA — والجملة التعريفية SMART INVENTORY</td></tr>
+        </table>
+      </div>
+      <h3 style="margin-top:24px;font-size:19px">اللي بتغيّره انت</h3>
+      <p style="margin-top:10px;color:var(--muted)">الإعدادات ← بيانات المحل: اسم المحل، تليفون المحل، العنوان، وجملة آخر الفاتورة. دي اللي بتطبع على الإيصال — ولو سبت أي خانة فاضية مش بتطبع خالص.</p>
+      <div class="callout tip">لو هتجيبه لمحل تاني: المحل يكتب بياناته في الإعدادات، وبعدها تمسح بياناتك انت من «مسح البيانات التجريبية» وتبدأ جديد. نفس النسخة بتخدم كل عميلك.</div>
+    </section>
+
+    <section class="sec" id="s14">
+      <h2><span class="num">14</span> حل المشاكل الشائعة</h2>
+      <p class="lead">لو حصلت مشكلة، دي أشهر الحالات وحلها.</p>
+      <div class="tblwrap">
+        <table>
+          <tr><th>المشكلة</th><th>الحل</th></tr>
+          <tr><td>الشباك الأسود بيقفل على طول</td><td>افتحه تاني واقرا آخر سطر. غالبًا المشغّل مش متسطّب — سطّبه من الموقع الرسمي وجرّب تاني.</td></tr>
+          <tr><td>المتصفح مش بيفتح لوحده</td><td>افتح المتصفح واكتب <code>http://localhost:7777</code> بنفسك.</td></tr>
+          <tr><td>«الباسورد مستخدم» أو الصفحة مش بتزبط</td><td>فيه نسخة تانية من البرنامج شغالة. اقفل كل الشاشات السودة، أو أعد تشغيل الجهاز.</td></tr>
+          <tr><td>الفاتورة مش بتطبع</td><td>اتأكد إن الطابعة متوصلة ومختارة في نافذة الطباعة، ومقاس الورق 80 مم. البرنامج بيفتح نافذة الطباعة وبتدوس Print.</td></tr>
+          <tr><td>نسيت كلمة مرور المدير</td><td>مفيش استرجاع أوتوماتيك. رجّع نسخة احتياطية قديمة، أو كلّمنا نعمللك حساب مدير جديد على نفس قاعدة البيانات.</td></tr>
+          <tr><td>الأرقام مش زي ما توقعت</td><td>افتح التقارير واختار نفس الفترة. الربح = المبيعات − المرتجعات − التكلفة − المصروفات.</td></tr>
+          <tr><td>عايز أنقل البرنامج لجهاز جديد</td><td>خد نسخة احتياطية ← فك الفولدر على الجهاز الجديد ← شغّل ← استرجاع.</td></tr>
+        </table>
+      </div>
+      <h3 style="margin-top:26px;font-size:19px">معلومات تقنية سريعة</h3>
+      <div class="tblwrap" style="margin-top:14px">
+        <table>
+          <tr><th>العنوان</th><td dir="ltr">http://localhost:7777</td></tr>
+          <tr><th>قاعدة البيانات</th><td dir="ltr">app\data\dokkan.db</td></tr>
+          <tr><th>النسخ الأوتوماتيك</th><td dir="ltr">app\data\backups</td></tr>
+        </table>
+      </div>
+      <div class="callout tip"><b>نصيحة:</b> خد نسخة احتياطية آخر كل يوم شغل. العملية بتاخد ثواني، وبتحميك من عطل الجهاز أو ضياع الفواتير.</div>
+    </section>
+
+    <div class="end">
+      <h3>الدليل خلص، والبرنامج جاهز</h3>
+      <p>لو حبيت تشوف البرنامج كصفحة تعريفية، أو تفتح دليل أكسير للصيدليات:</p>
+      <div class="links">
+        <a class="btn" href="https://lo69t.github.io/invexa/">موقع إنفيكسا</a>
+        <a class="btn ghost" href="https://lo69t.github.io/3m/">3M — كل البرامج</a>
+        <a class="btn ghost" href="https://lo69t.github.io/axir-guide/">دليل أكسير</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Invexa — by 3M · محمد محبوب نصار · الإصدار 1.1</span>
+    <span><a href="https://lo69t.github.io/3m/">3M</a> · <a href="https://lo69t.github.io/invexa/">إنفيكسا</a> · <span dir="ltr">01012289349</span></span>
+  </div>
+</footer>
+
+</body>
+</html>
